@@ -39,6 +39,7 @@ BuildRequires: cmake(Qt6Svg)
 BuildRequires: cmake(Qt6Quick)
 BuildRequires: cmake(KF6ConfigWidgets)
 BuildRequires: cmake(KF6Archive)
+BuildRequires: cmake(KF6I18n)
 BuildRequires: cmake(KF6BreezeIcons)
 # FIXME ^^^ is also provided by kf6-breeze-icons-devel
 BuildRequires: %mklibname -d KF6BreezeIcons
